@@ -1,0 +1,3 @@
+mutate-display.woff2 ("Mutate Display") is a modified version of Lilita One,
+Copyright (c) 2011 Juan Montoreano, licensed under the SIL Open Font License, Version 1.1.
+License text: https://openfontlicense.org
