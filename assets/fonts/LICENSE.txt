@@ -1,3 +1,5 @@
-mutate-display.woff2 ("Mutate Display") is a modified version of Lilita One,
-Copyright (c) 2011 Juan Montoreano, licensed under the SIL Open Font License, Version 1.1.
-License text: https://openfontlicense.org
+All fonts here are licensed under the SIL Open Font License, Version 1.1 (https://openfontlicense.org).
+
+space-grotesk-*.woff2: Space Grotesk, Copyright 2020 The Space Grotesk Project Authors.
+inter-*.woff2: Inter, Copyright 2016 The Inter Project Authors.
+mutate-display.woff2 ("Mutate Display") is a modified version of Lilita One, Copyright (c) 2011 Juan Montoreano.

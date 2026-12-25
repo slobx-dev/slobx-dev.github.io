@@ -11,18 +11,20 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://vinegames.com/delete-data/">
 <meta property="og:image" content="https://vinegames.com/assets/img/mutate-icon-512.png">
-<meta name="theme-color" content="#05110e">
+<meta name="theme-color" content="#060a09">
 
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/assets/fonts/mutate-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="34" height="34">Vine Games</a>
-<nav aria-label="Main"><a href="/">Home</a><a href="/games/mutate/">Mutate</a><a href="/community/">Community</a><a href="/support/">Support</a></nav>
-<a class="btn" href="/games/mutate/test/">Join the test</a>
+<a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30">Vine Games</a>
+<nav class="links" aria-label="Main"><a href="/games/mutate/">Mutate</a><a href="/community/">Community</a><a href="/support/">Support</a></nav>
+<a class="btn sm" href="/games/mutate/test/">Join the test</a>
+<details class="menu"><summary aria-label="Menu"><span></span></summary><div><a href="/">Home</a><a href="/games/mutate/">Mutate</a><a href="/community/">Community</a><a href="/support/">Support</a></div></details>
 </div></header>
 <main id="main">
 <div class="doc">
@@ -45,11 +47,12 @@
 </div>
 </main>
 <footer><div class="wrap">
-<div class="about"><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="34" height="34">Vine Games</a><p>An independent studio from Serbia making idle and incremental games for Android.</p></div>
-<div><h2>Mutate</h2><ul><li><a href="/games/mutate/">About the game</a></li><li><a href="/games/mutate/test/">Join the test</a></li><li><a href="/community/">Community</a></li><li><a href="https://discord.gg/unXxYTyfYq" target="_blank" rel="noopener">Discord</a></li></ul></div>
+<div class="about"><a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30">Vine Games</a><p>An independent studio from Serbia making idle and incremental games for Android.</p></div>
+<div><h2>Mutate</h2><ul><li><a href="/games/mutate/">About the game</a></li><li><a href="/games/mutate/test/">Join the test</a></li><li><a href="/community/">Community</a></li><li><a href="https://discord.gg/unXxYTyfYq" target="_blank" rel="noopener">Discord</a></li><li><a href="https://www.facebook.com/profile.php?id=61598013481944" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.reddit.com/r/MutateGame/" target="_blank" rel="noopener">Reddit</a></li></ul></div>
 <div><h2>Help</h2><ul><li><a href="/support/">Support</a></li><li><a href="/delete-data/">Delete your data</a></li><li><a href="mailto:support@vinegames.com">support@vinegames.com</a></li></ul></div>
 <div><h2>Legal</h2><ul><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
 <div class="legal">© 2026 Vine Games</div>
 </div></footer>
+<script>document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.menu[open]').forEach(function(m){m.open=false})})</script>
 </body>
 </html>
